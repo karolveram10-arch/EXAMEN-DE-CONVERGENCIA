@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Examen de Convergencia</title>
+</head>
+<body>
+  <h1>Examen de Convergencia</h1>
+
+  <ul>
+    <li><a href="1_sensitivos.html">Pares craneales sensitivos</a></li>
+    <li><a href="2_motores.html">Pares craneales motores</a></li>
+    <li><a href="3_mixtos.html">Pares craneales mixtos</a></li>
+  </ul>
+</body>
+</html>
